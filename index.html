@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nail Bliss By Faith | Professional Home-Based Nail Tech in Vancouver & Smithers, BC, Canada. Specializing in Polygel, Gel X, French manicure, pedicures, and wig styling/revamping. Book your appointment via WhatsApp.">
+    <title>Nail Bliss By Faith | Home-Based Nail Tech in Vancouver & Smithers BC</title>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nail Bliss By Faith | Home-Based Nail Tech in Vancouver & Smithers BC">
+    <meta property="og:description" content="Professional home-based nail studio in Vancouver & Smithers, BC. Specializing in Polygel, Gel X, French manicure, pedicures, and wig revamping.">
+    <meta property="og:image" content="Assets/nails-cherries.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Nail Bliss By Faith | Home-Based Nail Tech in Vancouver & Smithers BC">
+    <meta property="twitter:description" content="Professional home-based nail studio in Vancouver & Smithers, BC. Specializing in Polygel, Gel X, French manicure, pedicures, and wig revamping.">
+    <meta property="twitter:image" content="Assets/nails-cherries.jpg">
+
+    <!-- LocalBusiness Structured Data JSON-LD for Vancouver & Smithers -->
+    <script type="application/ld+json">
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Nail Bliss By Faith",
+        "image": "https://wa.me/message/6EAE7IGNZTQZM1",
+        "telephone": "+17788375637",
+        "url": "https://wa.me/message/6EAE7IGNZTQZM1",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Vancouver",
+          "addressRegion": "BC",
+          "addressCountry": "CA"
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Nail Bliss By Faith",
+        "image": "https://wa.me/message/6EAE7IGNZTQZM1",
+        "telephone": "+17788375637",
+        "url": "https://wa.me/message/6EAE7IGNZTQZM1",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Smithers",
+          "addressRegion": "BC",
+          "addressCountry": "CA"
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      }
+    ]
+    </script>
+    
+    <!-- Google Fonts: Playfair Display for headings, Jost for clean luxury body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'playfair': ['"Playfair Display"', 'serif'],
+                        'jost': ['"Jost"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            cream: '#FCFAF7',
+                            blush: '#FFF5F5',
+                            roseLight: '#FCE7E9',
+                            rose: '#FB7185',
+                            roseDark: '#E11D48',
+                            gold: '#D4AF37',
+                            goldLight: '#F3E5AB',
+                            charcoal: '#1C1917',
+                        }
+                    },
+                    animation: {
+                        'pulse-subtle': 'pulseSubtle 2s infinite',
+                        'bounce-slow': 'bounce 2s infinite',
+                    },
+                    keyframes: {
+                        pulseSubtle: {
+                            '0%, 100%': { transform: 'scale(1)', opacity: '1' },
+                            '50%': { transform: 'scale(1.05)', opacity: '0.9' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom External CSS (Handles animations, shimmers, underlines and scroll transitions cleanly) -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="text-brand-charcoal overflow-x-hidden antialiased">
+
+    <!-- Ambient decorative blobs background -->
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
+        <div class="absolute top-[10%] left-[-10%] w-[40vw] h-[40vw] rounded-full bg-rose-200/20 blur-3xl"></div>
+        <div class="absolute top-[30%] right-[-10%] w-[35vw] h-[35vw] rounded-full bg-amber-200/20 blur-3xl"></div>
+        <div class="absolute top-[60%] left-[5%] w-[45vw] h-[45vw] rounded-full bg-rose-100/30 blur-3xl"></div>
+    </div>
+
+    <!-- 1. TOP NAV BAR -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Wordmark / Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="flex items-center space-x-2 group">
+                        <!-- Custom Gold Sparkle SVG -->
+                        <svg class="w-7 h-7 text-brand-gold group-hover:rotate-12 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 21L7.188 15.904L2 15L7.188 14.096L9 9L9.813 14.096L15 15L9.813 15.904ZM19.071 4.929L18.5 8L17.429 4.929L14.5 4.5L17.429 4.071L18.5 1L19.071 4.071L22 4.5L19.071 4.929ZM19.071 18.929L18.5 22L17.429 18.929L14.5 18.5L17.429 18.071L18.5 15L19.071 18.071L22 18.5L19.071 18.929Z"/>
+                        </svg>
+                        <span class="font-playfair text-xl sm:text-2xl font-semibold tracking-wide text-brand-charcoal">Nail Bliss By Faith</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="nav-link text-brand-charcoal/80 hover:text-brand-charcoal font-medium text-sm sm:text-base tracking-widest uppercase transition-colors">Services</a>
+                    <a href="#gallery" class="nav-link text-brand-charcoal/80 hover:text-brand-charcoal font-medium text-sm sm:text-base tracking-widest uppercase transition-colors">Gallery</a>
+                    <a href="#why-choose-me" class="nav-link text-brand-charcoal/80 hover:text-brand-charcoal font-medium text-sm sm:text-base tracking-widest uppercase transition-colors">About</a>
+                    <a href="#contact" class="nav-link text-brand-charcoal/80 hover:text-brand-charcoal font-medium text-sm sm:text-base tracking-widest uppercase transition-colors">Contact</a>
+                    
+                    <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" 
+                       class="btn-shimmer bg-gradient-to-r from-brand-rose to-brand-gold text-white font-semibold text-sm tracking-wider uppercase px-6 py-3 rounded-full shadow-lg shadow-rose-200/50 hover:scale-105 transition-all duration-300">
+                        Book Now
+                    </a>
+                </div>
+                
+                <!-- Hamburger Menu Icon -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-brand-charcoal p-2 focus:outline-none" aria-label="Toggle menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path id="hamburger-icon" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Slider Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 z-40 bg-brand-cream/95 backdrop-blur-md transform translate-x-full transition-transform duration-500 ease-in-out md:hidden flex flex-col justify-center items-center space-y-8">
+            <a href="#services" class="mobile-nav-link text-2xl font-playfair font-medium text-brand-charcoal tracking-wide hover:text-brand-rose transition-colors">Services</a>
+            <a href="#gallery" class="mobile-nav-link text-2xl font-playfair font-medium text-brand-charcoal tracking-wide hover:text-brand-rose transition-colors">Gallery</a>
+            <a href="#why-choose-me" class="mobile-nav-link text-2xl font-playfair font-medium text-brand-charcoal tracking-wide hover:text-brand-rose transition-colors">About</a>
+            <a href="#contact" class="mobile-nav-link text-2xl font-playfair font-medium text-brand-charcoal tracking-wide hover:text-brand-rose transition-colors">Contact</a>
+            
+            <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" 
+               class="btn-shimmer bg-gradient-to-r from-brand-rose to-brand-gold text-white font-semibold text-lg tracking-wider uppercase px-8 py-4 rounded-full shadow-lg shadow-rose-200/50 hover:scale-105 transition-all duration-300">
+                Book on WhatsApp
+            </a>
+        </div>
+    </nav>
+
+    <!-- 2. HERO -->
+    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-4 sm:px-6 lg:px-8 z-10 overflow-hidden bg-brand-cream">
+        <!-- Hero Background Image & Readability Gradient Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="Assets/nails-cherries.jpg" alt="Premium nail designs by Nail Bliss By Faith" class="w-full h-full object-cover object-center lg:object-right opacity-80 lg:opacity-100">
+            <!-- Smooth gradient fade from cream to transparent on the right, providing high text readability -->
+            <div class="absolute inset-0 bg-gradient-to-b from-brand-cream/95 via-brand-cream/90 to-brand-cream/95 lg:bg-gradient-to-r lg:from-brand-cream lg:via-brand-cream/90 lg:to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full relative z-10">
+            <!-- Centered on mobile, left-aligned on large screens with wide text blocks -->
+            <div class="lg:max-w-3xl text-center lg:text-left space-y-6 md:space-y-8">
+                <!-- Location Eyebrow -->
+                <div class="flex items-center justify-center lg:justify-start space-x-3 text-brand-gold tracking-widest font-semibold text-sm sm:text-base uppercase">
+                    <span class="h-[1px] w-8 bg-brand-gold"></span>
+                    <span>Vancouver & Smithers, BC, Canada</span>
+                    <span class="h-[1px] w-8 bg-brand-gold"></span>
+                </div>
+                
+                <!-- Main Headline -->
+                <h1 class="font-playfair text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-brand-charcoal">
+                    Elevated Nail Artistry & <br>
+                    <span class="bg-gradient-to-r from-brand-rose to-brand-gold bg-clip-text text-transparent">Professional Styling</span>
+                </h1>
+                
+                <!-- Subtitle / Tagline (Increased font size) -->
+                <p class="text-xl md:text-2xl text-brand-charcoal/90 font-light leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                    A home-based nail studio offering beautiful manicures, gel nails, and custom nail art in a clean, relaxing environment. We are passionate about creating stunning, long-lasting nails while providing exceptional customer service and a personalized experience.
+                </p>
+                
+                <!-- CTA buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                    <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" 
+                       class="btn-shimmer w-full sm:w-auto bg-gradient-to-r from-brand-rose to-brand-gold text-white font-semibold text-base tracking-wider uppercase px-8 py-4 rounded-full shadow-xl shadow-rose-200 hover:scale-105 transition-all duration-300 text-center">
+                        Book on WhatsApp
+                    </a>
+                    
+                    <a href="#services" 
+                       class="w-full sm:w-auto border border-brand-rose/40 hover:border-brand-rose text-brand-charcoal hover:bg-rose-50/50 font-semibold text-base tracking-wider uppercase px-8 py-4 rounded-full transition-all duration-300 text-center">
+                        View Services
+                    </a>
+                </div>
+                
+                <!-- Star Rating Row (Increased font size) -->
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-6 border-t border-brand-charcoal/5">
+                    <div class="flex text-brand-gold">
+                        <!-- Star SVGs -->
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <span class="text-base font-medium text-brand-charcoal/80 tracking-wide">Trusted home-based studios in Vancouver & Smithers</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bouncing chevron down indicator -->
+        <a href="#services" class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-brand-gold animate-bounce-slow flex flex-col items-center group" aria-label="Scroll Down">
+            <span class="text-xs tracking-[0.25em] uppercase font-semibold text-brand-charcoal/60 group-hover:text-brand-charcoal transition-colors mb-1">Explore</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/>
+            </svg>
+        </a>
+    </section>
+
+    <!-- SECTION DIVIDER -->
+    <div class="w-full flex items-center justify-center py-6">
+        <div class="h-[1px] w-24 bg-gradient-to-r from-transparent via-brand-gold to-transparent"></div>
+    </div>
+
+    <!-- 3. SERVICES (Catalog style) -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-brand-gold text-xs font-semibold tracking-[0.3em] uppercase block mb-3">Our Menu</span>
+                <h2 class="font-playfair text-4xl sm:text-5xl font-semibold text-brand-charcoal mb-4">Services & Styling</h2>
+                <p class="text-brand-rose font-medium text-base tracking-wide">
+                    Prices start from $45 depending on nail design and length.
+                </p>
+            </div>
+            
+            <!-- Service Cards Grid (8 service offerings with photo headers) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Polygel Application (Has Image) -->
+                <div class="reveal flex flex-col justify-between bg-white border border-rose-100/50 rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group">
+                    <div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.37 PM.jpeg" alt="Polygel Application" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Polygel Application</h3>
+                            <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                                Hybrid nail modeling overlay combining the strength of acrylics with the lightness of gels. Meticulously shaped and cured.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="w-full block bg-brand-charcoal hover:bg-brand-rose text-white text-xs font-semibold tracking-wider uppercase py-4 rounded-full text-center transition-all duration-300">
+                            Book Service
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2: Gel x (Has Image) -->
+                <div class="reveal flex flex-col justify-between bg-white border border-rose-100/50 rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group">
+                    <div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.37 PM (2).jpeg" alt="Gel X Extensions" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Gel X Extensions</h3>
+                            <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                                Full-coverage soft gel extensions sculpted directly on your natural nails for instant length, strength, and premium durability.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="w-full block bg-brand-charcoal hover:bg-brand-rose text-white text-xs font-semibold tracking-wider uppercase py-4 rounded-full text-center transition-all duration-300">
+                            Book Service
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3: Gel polish (Has Image) -->
+                <div class="reveal flex flex-col justify-between bg-white border border-rose-100/50 rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group">
+                    <div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.37 PM (1).jpeg" alt="Gel Polish" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Gel Polish</h3>
+                            <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                                Immaculate prep followed by high-quality gel color overlay, cured under LED for a chip-free shine that lasts up to 3 weeks.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="w-full block bg-brand-charcoal hover:bg-brand-rose text-white text-xs font-semibold tracking-wider uppercase py-4 rounded-full text-center transition-all duration-300">
+                            Book Service
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 4: French Manicure (Has Image) -->
+                <div class="reveal flex flex-col justify-between bg-white border border-rose-100/50 rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group">
+                    <div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="Assets/nails-cherries.jpg" alt="French Manicure cherries design" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">French Manicure</h3>
+                            <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                                Timeless, classy look featuring crisp white or colored tips painted over a sheer pink or nude base coat.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="w-full block bg-brand-charcoal hover:bg-brand-rose text-white text-xs font-semibold tracking-wider uppercase py-4 rounded-full text-center transition-all duration-300">
+                            Book Service
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 5: Pedicure (Has Image) -->
+                <div class="reveal flex flex-col justify-between bg-white border border-rose-100/50 rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group">
+                    <div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.38 PM.jpeg" alt="Pedicure work" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Pedicure</h3>
+                            <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                                Relaxing feet spa package detailing nail shaping, cuticle cleanup, scrub exfoliation, massage, and professional gel polish.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="w-full block bg-brand-charcoal hover:bg-brand-rose text-white text-xs font-semibold tracking-wider uppercase py-4 rounded-full text-center transition-all duration-300">
+                            Book Service
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 6: Toe Nail Designs (Has Image) -->
+                <div class="reveal flex flex-col justify-between bg-white border border-rose-100/50 rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group">
+                    <div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="Assets/toe-nail-designs.jpg" alt="Toe Nail Designs" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Toe Nail Designs</h3>
+                            <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                                Custom decals, patterns, and geometric line work detailed perfectly to give your toes a gorgeous aesthetic boost.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="w-full block bg-brand-charcoal hover:bg-brand-rose text-white text-xs font-semibold tracking-wider uppercase py-4 rounded-full text-center transition-all duration-300">
+                            Book Service
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 7: Cat Eye Design (Has Image) -->
+                <div class="reveal flex flex-col justify-between bg-white border border-rose-100/50 rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group">
+                    <div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="Assets/nails-cateye.jpg" alt="Cat Eye Design" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Cat Eye Design</h3>
+                            <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                                Hypnotic, multidimensional velvet effect using magnetic gel polish to pull metallic particles into a sharp galaxy line.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="w-full block bg-brand-charcoal hover:bg-brand-rose text-white text-xs font-semibold tracking-wider uppercase py-4 rounded-full text-center transition-all duration-300">
+                            Book Service
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 8: Wig Treatment, Revamping & Styling (Has Image) -->
+                <div class="reveal flex flex-col justify-between bg-white border border-rose-100/50 rounded-3xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group">
+                    <div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="Assets/wig-curly.jpg" alt="Wig Revamping & Styling" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        </div>
+                        <div class="p-8 space-y-4">
+                            <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Wig Revamping & Styling</h3>
+                            <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                                Premium hair care packages: deep conditioning wash, knot bleaching, customized customization, styling, and structural restoration.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-8 pb-8">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="w-full block bg-brand-charcoal hover:bg-brand-rose text-white text-xs font-semibold tracking-wider uppercase py-4 rounded-full text-center transition-all duration-300">
+                            Book Service
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Other Nail Care & Hair Services (Without images, listed beautifully) -->
+            <div class="mt-20 border-t border-rose-100/50 pt-16 reveal">
+                <div class="text-center max-w-xl mx-auto mb-12">
+                    <h3 class="font-playfair text-3xl font-semibold text-brand-charcoal mb-2">Other Nail Care & Hair Services</h3>
+                    <p class="text-brand-charcoal/50 font-light text-sm">Essential additions to complete your styling experience.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Nail Repair -->
+                    <div class="bg-white border border-rose-100/30 rounded-3xl p-8 hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+                        <div class="space-y-3">
+                            <h4 class="font-playfair text-xl font-semibold text-brand-charcoal group-hover:text-brand-rose transition-colors">Nail Repair</h4>
+                            <p class="text-xs font-light text-brand-charcoal/70 leading-relaxed">
+                                Emergency fixes for chipped, split, or broken enhancements, returning structural stability and nail health securely.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="mt-6 inline-flex items-center text-xs font-semibold tracking-wider text-brand-rose hover:text-brand-roseDark transition-colors uppercase">
+                            <span>Book Repair</span>
+                            <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+
+                    <!-- Polish Changes -->
+                    <div class="bg-white border border-rose-100/30 rounded-3xl p-8 hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+                        <div class="space-y-3">
+                            <h4 class="font-playfair text-xl font-semibold text-brand-charcoal group-hover:text-brand-rose transition-colors">Polish Changes</h4>
+                            <p class="text-xs font-light text-brand-charcoal/70 leading-relaxed">
+                                Quick removal of old regular or gel polish, followed by light filing and application of your fresh replacement shade.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="mt-6 inline-flex items-center text-xs font-semibold tracking-wider text-brand-rose hover:text-brand-roseDark transition-colors uppercase">
+                            <span>Book Change</span>
+                            <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+
+                    <!-- Nail Removal -->
+                    <div class="bg-white border border-rose-100/30 rounded-3xl p-8 hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+                        <div class="space-y-3">
+                            <h4 class="font-playfair text-xl font-semibold text-brand-charcoal group-hover:text-brand-rose transition-colors">Nail Removal</h4>
+                            <p class="text-xs font-light text-brand-charcoal/70 leading-relaxed">
+                                Gentle, non-damaging soak-off process for acrylics, polygel, or soft gel extensions to preserve natural nail integrity.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="mt-6 inline-flex items-center text-xs font-semibold tracking-wider text-brand-rose hover:text-brand-roseDark transition-colors uppercase">
+                            <span>Book Removal</span>
+                            <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+
+                    <!-- Artificial Nails -->
+                    <div class="bg-white border border-rose-100/30 rounded-3xl p-8 hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+                        <div class="space-y-3">
+                            <h4 class="font-playfair text-xl font-semibold text-brand-charcoal group-hover:text-brand-rose transition-colors">Artificial Nails</h4>
+                            <p class="text-xs font-light text-brand-charcoal/70 leading-relaxed">
+                                Expert application of premium full-tip overlay extensions, curated to create structurally perfect extensions.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="mt-6 inline-flex items-center text-xs font-semibold tracking-wider text-brand-rose hover:text-brand-roseDark transition-colors uppercase">
+                            <span>Book Application</span>
+                            <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+
+                    <!-- Traditional Sew-ins -->
+                    <div class="bg-white border border-rose-100/30 rounded-3xl p-8 hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+                        <div class="space-y-3">
+                            <h4 class="font-playfair text-xl font-semibold text-brand-charcoal group-hover:text-brand-rose transition-colors">Traditional Sew-ins</h4>
+                            <p class="text-xs font-light text-brand-charcoal/70 leading-relaxed">
+                                Seamless extensions install detailing custom braids foundation base, secure sewing techniques, and elegant custom styling.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="mt-6 inline-flex items-center text-xs font-semibold tracking-wider text-brand-rose hover:text-brand-roseDark transition-colors uppercase">
+                            <span>Book Sew-ins</span>
+                            <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+    <!-- SECTION DIVIDER -->
+    <div class="w-full flex items-center justify-center py-6">
+        <div class="h-[1px] w-24 bg-gradient-to-r from-transparent via-brand-gold to-transparent"></div>
+    </div>
+
+    <!-- 4. GALLERY -->
+    <section id="gallery" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-brand-gold text-xs font-semibold tracking-[0.3em] uppercase block mb-3">Portfolio</span>
+                <h2 class="font-playfair text-4xl sm:text-5xl font-semibold text-brand-charcoal mb-4">My Work</h2>
+                <p class="text-brand-charcoal/70 font-light text-sm tracking-wide">
+                    A glimpse of recent custom nail creations and client work. Follow my socials for daily updates.
+                </p>
+            </div>
+            
+            <!-- Gallery Masonry/Clean Grid displaying all 13 local images -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 reveal">
+                
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/nails-cherries.jpg" alt="Cherries French Tips Design" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/nails-cateye.jpg" alt="Deep Red Cat Eye Design" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/toe-nail-designs.jpg" alt="Custom Toe Nail Designs" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.37 PM.jpeg" alt="Nail Design 4" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.37 PM (1).jpeg" alt="Nail Design 5" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.37 PM (2).jpeg" alt="Nail Design 6" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.38 PM.jpeg" alt="Nail Design 7" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.38 PM (1).jpeg" alt="Nail Design 8" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.38 PM (2).jpeg" alt="Nail Design 9" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.38 PM (3).jpeg" alt="Nail Design 10" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.38 PM (4).jpeg" alt="Nail Design 11" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.38 PM (5).jpeg" alt="Nail Design 12" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/WhatsApp Image 2026-06-29 at 9.35.38 PM (6).jpeg" alt="Nail Design 13" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 14: Curly Wig -->
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/wig-curly.jpg" alt="Curly Wig Styling" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 15: Highlight Bob Wig -->
+                <div class="group relative aspect-square rounded-2xl overflow-hidden bg-brand-blush border border-rose-100 shadow-sm cursor-pointer">
+                    <img src="Assets/wig-bob.png" alt="Highlight Bob Wig Styling" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-brand-charcoal/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all duration-300">
+                        <div class="w-10 h-10 rounded-full bg-white/90 flex items-center justify-center text-brand-gold shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- TikTok CTA Link -->
+            <div class="text-center mt-12 reveal">
+                <a href="https://www.tiktok.com/@nail.tech.in.nort?_r=1&_t=ZS-98DxiIlSzeJ" target="_blank" class="inline-flex items-center space-x-2 text-sm font-semibold tracking-widest text-brand-gold hover:text-brand-rose transition-colors uppercase">
+                    <span>Follow on TikTok for more</span>
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.02 1.63 4.14.95.96 2.27 1.6 3.65 1.76v3.74c-1.37-.02-2.72-.41-3.89-1.15-.48-.31-.9-.69-1.25-1.12v7.79c.01 1.76-.48 3.51-1.46 4.93-1.4 1.95-3.84 3.06-6.24 2.82-2.37-.18-4.57-1.63-5.59-3.79-1.07-2.18-.8-4.9 0.7-6.8 1.24-1.5 3.19-2.34 5.15-2.22v3.77c-1.07-.08-2.18.31-2.88 1.13-.74.83-.91 2.07-.46 3.1.41.97 1.41 1.64 2.47 1.66 1.34.02 2.54-.93 2.76-2.26.07-.35.08-.71.07-1.07V.02z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION DIVIDER -->
+    <div class="w-full flex items-center justify-center py-6">
+        <div class="h-[1px] w-24 bg-gradient-to-r from-transparent via-brand-gold to-transparent"></div>
+    </div>
+
+    <!-- 5. WHY CHOOSE ME (TRUST SECTION) -->
+    <section id="why-choose-me" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <!-- Grid Row -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                
+                <!-- Trust item 1 -->
+                <div class="reveal space-y-4 px-6">
+                    <div class="mx-auto w-16 h-16 rounded-full bg-brand-blush flex items-center justify-center text-brand-gold border border-rose-100/50 shadow-md">
+                        <!-- Custom SVG Certificate -->
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0110 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0114 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Certified Care</h3>
+                    <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                        Strictly certified routines focusing on structural health, perfect alignment, and premium nail enhancement techniques.
+                    </p>
+                </div>
+
+                <!-- Trust item 2 -->
+                <div class="reveal space-y-4 px-6 delay-100">
+                    <div class="mx-auto w-16 h-16 rounded-full bg-brand-blush flex items-center justify-center text-brand-gold border border-rose-100/50 shadow-md">
+                        <!-- Custom SVG Star Shield -->
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Premium Products</h3>
+                    <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                        We exclusively select high-grade, low-odor, long-lasting, and nourishing formulas for every treatment.
+                    </p>
+                </div>
+
+                <!-- Trust item 3 -->
+                <div class="reveal space-y-4 px-6 delay-200">
+                    <div class="mx-auto w-16 h-16 rounded-full bg-brand-blush flex items-center justify-center text-brand-gold border border-rose-100/50 shadow-md">
+                        <!-- Custom SVG Studio -->
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-playfair text-2xl font-semibold text-brand-charcoal">Relaxing Home Studio</h3>
+                    <p class="text-sm font-light text-brand-charcoal/70 leading-relaxed">
+                        A cozy, private home-based studio setting. Highly sterilized tooling and private time set aside just for you.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION DIVIDER -->
+    <div class="w-full flex items-center justify-center py-6">
+        <div class="h-[1px] w-24 bg-gradient-to-r from-transparent via-brand-gold to-transparent"></div>
+    </div>
+
+    <!-- 6. LOCATION & CONTACT -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-brand-gold text-xs font-semibold tracking-[0.3em] uppercase block mb-3">Get In Touch</span>
+                <h2 class="font-playfair text-4xl sm:text-5xl font-semibold text-brand-charcoal mb-4">Visit or Book Your Appointment</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch reveal">
+                
+                <!-- Contact info Card -->
+                <div class="lg:col-span-5 bg-white border border-rose-100 rounded-3xl p-8 sm:p-10 shadow-lg flex flex-col justify-between">
+                    <div class="space-y-8">
+                        <div>
+                            <span class="text-brand-gold text-[10px] font-semibold tracking-widest uppercase block mb-1">Our Locations</span>
+                            <p class="text-xl font-medium text-brand-charcoal">Vancouver & Smithers, BC, Canada</p>
+                            <p class="text-sm text-brand-charcoal/60 mt-1">Home-based studios in both Vancouver and Smithers. Address coordinates provided upon booking confirmation.</p>
+                        </div>
+                        
+                        <div>
+                            <span class="text-brand-gold text-[10px] font-semibold tracking-widest uppercase block mb-1">Telephone</span>
+                            <a href="tel:+17788375637" class="text-xl font-medium text-brand-charcoal hover:text-brand-rose transition-colors">+1(778)837-5637</a>
+                            <p class="text-sm text-brand-charcoal/60 mt-1">Tap to call or text directly</p>
+                        </div>
+
+                        <div>
+                            <span class="text-brand-gold text-[10px] font-semibold tracking-widest uppercase block mb-1">Opening Hours</span>
+                            <!-- PLACEHOLDER_HOURS -->
+                            <p class="text-sm font-medium text-brand-charcoal">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                            <p class="text-sm font-medium text-brand-charcoal">Sun: Closed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10 pt-8 border-t border-brand-charcoal/5">
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" 
+                           class="btn-shimmer w-full bg-gradient-to-r from-brand-rose to-brand-gold text-white font-semibold text-sm tracking-wider uppercase py-4 rounded-full shadow-lg shadow-rose-200 hover:scale-105 transition-all duration-300 block text-center">
+                            Book on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Frame Map Area -->
+                <div class="lg:col-span-7 relative min-h-[300px] rounded-3xl overflow-hidden shadow-lg border border-rose-100 flex items-stretch">
+                    <!-- Decorative framed container -->
+                    <div class="absolute -inset-1 rounded-[2rem] border border-brand-gold/30 pointer-events-none z-20"></div>
+                    <!-- Custom Map display / Placeholder -->
+                    <div class="w-full bg-brand-blush relative flex flex-col items-center justify-center p-8 text-center">
+                        <div class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-brand-gold shadow-md mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-playfair text-xl font-semibold mb-2">Studio Location Map</h4>
+                        <p class="text-sm font-light text-brand-charcoal/70 max-w-sm mb-4">Located in Vancouver and Smithers, British Columbia, Canada. Exact home studio addresses will be sent with your booking confirmation.</p>
+                        <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" class="text-xs font-semibold tracking-widest text-brand-gold hover:text-brand-rose transition-colors uppercase">Get Directions</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/message/6EAE7IGNZTQZM1" target="_blank" 
+       class="wa-float fixed bottom-6 right-6 z-40 bg-gradient-to-r from-brand-rose to-brand-gold hover:scale-110 text-white rounded-full p-4 shadow-xl shadow-rose-300 hover:shadow-rose-400 transition-all duration-300"
+       aria-label="Book on WhatsApp">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.037 1.016-1.037 2.479 0 1.462 1.062 2.875 1.21 3.074.149.198 2.096 3.2 5.077 4.487.712.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.172-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.4-5.163c0-5.45 4.439-9.889 9.892-9.889 2.64 0 5.122 1.03 6.988 2.898a9.824 9.824 0 012.9 6.991c.003 5.45-4.437 9.888-9.887 9.888z"/>
+        </svg>
+    </a>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-brand-charcoal text-white py-16 px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 items-center text-center md:text-left">
+            <!-- Col 1 -->
+            <div>
+                <h3 class="font-playfair text-2xl font-semibold tracking-wide text-white mb-2">Nail Bliss By Faith</h3>
+                <p class="text-xs tracking-widest text-brand-gold uppercase font-semibold">Vancouver & Smithers, BC</p>
+            </div>
+            
+            <!-- Col 2: Coordinates -->
+            <div class="space-y-2 text-sm text-white/60">
+                <p>Phone: <a href="tel:+17788375637" class="hover:text-brand-gold transition-colors">+1(778)837-5637</a></p>
+                <p>Locations: Vancouver & Smithers, BC, Canada</p>
+            </div>
+            
+            <!-- Col 3: Socials -->
+            <div class="flex justify-center md:justify-end space-x-6">
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@nail.tech.in.nort?_r=1&_t=ZS-98DxiIlSzeJ" target="_blank" class="text-white/60 hover:text-brand-gold transition-colors" aria-label="TikTok">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.02 1.63 4.14.95.96 2.27 1.6 3.65 1.76v3.74c-1.37-.02-2.72-.41-3.89-1.15-.48-.31-.9-.69-1.25-1.12v7.79c.01 1.76-.48 3.51-1.46 4.93-1.4 1.95-3.84 3.06-6.24 2.82-2.37-.18-4.57-1.63-5.59-3.79-1.07-2.18-.8-4.9 0.7-6.8 1.24-1.5 3.19-2.34 5.15-2.22v3.77c-1.07-.08-2.18.31-2.88 1.13-.74.83-.91 2.07-.46 3.1.41.97 1.41 1.64 2.47 1.66 1.34.02 2.54-.93 2.76-2.26.07-.35.08-.71.07-1.07V.02z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/5 text-center text-xs text-white/40">
+            <p>&copy; <span id="year">2026</span> Nail Bliss By Faith &mdash; Vancouver & Smithers, BC, Canada. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom External Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>
